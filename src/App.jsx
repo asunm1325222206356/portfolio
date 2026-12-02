@@ -134,11 +134,12 @@ function App() {
               <span>Django</span>
               <span>MySQL</span>
             </div>
-            <a
-  href="#"
-  onClick={(e) => e.preventDefault()}
+           <a
+             href="https://student-management-system-oms9.onrender.com"
+             target="_blank"
+            rel="noreferrer"
 >
-  Coming Soon →
+  View Project →
 </a>
           </div>
 
