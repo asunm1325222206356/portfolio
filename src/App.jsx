@@ -110,10 +110,10 @@ function App() {
               <span>CSS</span>
               <span>JavaScript</span>
             </div>
-       <a
-          href="https://urban-vibe.onrender.com"
-            target="_blank"
-           rel="noreferrer"
+    <a
+      href="https://urban-vibe.onrender.com/"
+      target="_blank"
+      rel="noreferrer"
 >
   View Project →
 </a>
