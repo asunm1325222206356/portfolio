@@ -111,7 +111,7 @@ function App() {
               <span>JavaScript</span>
             </div>
        <a
-          href="https://urban-vibe-xxxx.onrender.com"
+          href="https://urban-vibe.onrender.com"
             target="_blank"
            rel="noreferrer"
 >
