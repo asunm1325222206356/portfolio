@@ -110,11 +110,11 @@ function App() {
               <span>CSS</span>
               <span>JavaScript</span>
             </div>
-             <a
-             href="http://localhost:5173"
-             target="_blank"
-             rel="noreferrer"
-                >
+       <a
+          href="https://student-management-system-oms9.onrender.com"
+            target="_blank"
+           rel="noreferrer"
+>
   View Project →
 </a>
           </div>
